@@ -1,0 +1,1 @@
+Thank you for visiting our Wiki's page.
